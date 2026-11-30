@@ -1,0 +1,34 @@
+booted: true
+[link's house] room 104 mode 07 indoors 1 follower 00 flags 00 prog 00 sword 00 zelda_sprite nil
+    pal 2 aux  7FFF 6949 62EC 6FF4 14A5 7F51 7E4F -> VANILLA
+    pal 2 main 7FFF 6949 62EC 6FF4 14A5 7F51 7E4F -> VANILLA
+[outside] room 104 mode 09 indoors 0 follower 05 flags 10 prog 00 sword 00 zelda_sprite nil
+    pal 2 aux  7FFF 6949 62EC 6FF4 14A5 7F51 7E4F -> VANILLA
+    pal 2 main 7FFF 6949 62EC 6FF4 14A5 7F51 7E4F -> VANILLA
+[cell] room 080 mode 07 indoors 1 follower 00 flags 10 prog 01 sword 01 zelda_sprite 0
+    pal 2 aux  7FFF 11B7 369E 14A5 1550 4E74 0A4A -> SPRITE
+    pal 2 main 7FFF 11B7 369E 14A5 1550 4E74 0A4A -> SPRITE
+1 cell: SPRITE
+[castle, following (standing)] room 061 mode 07 indoors 1 follower 01 flags 10 prog 01 sword 01 zelda_sprite nil
+    pal 2 aux  7FFF 11B7 369E 14A5 1550 4E74 0A4A -> SPRITE
+    pal 2 main 7FFF 11B7 369E 14A5 1550 4E74 0A4A -> SPRITE
+[castle, following (walking left)] room 061 mode 07 indoors 1 follower 01 flags 10 prog 01 sword 01 zelda_sprite nil
+    pal 2 aux  7FFF 11B7 369E 14A5 1550 4E74 0A4A -> SPRITE
+    pal 2 main 7FFF 11B7 369E 14A5 1550 4E74 0A4A -> SPRITE
+2 following: SPRITE
+[sanctuary, arriving with Zelda] room 012 mode 07 indoors 1 follower 01 flags 14 prog 01 sword 01 zelda_sprite nil
+    pal 2 aux  7FFF 11B7 369E 14A5 1550 4E74 0A4A -> SPRITE
+    pal 2 main 7FFF 11B7 369E 14A5 1550 4E74 0A4A -> SPRITE
+drop-off happened in game: true
+[sanctuary after drop-off] room 012 mode 07 indoors 1 follower 00 flags 14 prog 01 sword 01 zelda_sprite 15
+    pal 2 aux  7FFF 11B7 369E 14A5 1550 4E74 0A4A -> SPRITE
+    pal 2 main 7FFF 11B7 369E 14A5 1550 4E74 0A4A -> SPRITE
+3 sanctuary: SPRITE
+[sanctuary revisit] room 012 mode 07 indoors 1 follower 00 flags 14 prog 02 sword 01 zelda_sprite 1
+    pal 2 aux  7FFF 11B7 369E 14A5 1550 4E74 0A4A -> SPRITE
+    pal 2 main 7FFF 11B7 369E 14A5 1550 4E74 0A4A -> SPRITE
+3b sanctuary revisit: SPRITE
+[castle after the rescue] room 061 mode 07 indoors 1 follower 00 flags 14 prog 02 sword 01 zelda_sprite nil
+    pal 2 aux  7FFF 6949 62EC 6FF4 14A5 7F51 7E4F -> VANILLA
+    pal 2 main 7FFF 6949 62EC 6FF4 14A5 7F51 7E4F -> VANILLA
+4 after: VANILLA
