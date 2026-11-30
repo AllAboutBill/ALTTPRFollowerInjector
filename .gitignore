@@ -1,8 +1,3 @@
-# Source + build tooling are kept local, not published (binary-only repo)
-src/
-build.bat
-requirements.txt
-
 # PyInstaller build artifacts
 build/
 dist/
@@ -30,5 +25,3 @@ tools/verify/*.state
 PRODUCT.md
 DESIGN.md
 .impeccable/
-tests/
-tools/

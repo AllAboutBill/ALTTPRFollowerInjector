@@ -1,0 +1,6 @@
+# Runtime (to run from source: python src\app.py)
+Pillow>=9.0
+pywebview>=5.0     # pulls in pythonnet on Windows (Edge WebView2 window)
+
+# Tools only: tools\palette_usage_probe.py needs pyyaml; tools\ui_shot.py needs playwright
+# Build only (to rebuild the EXE): pip install pyinstaller
